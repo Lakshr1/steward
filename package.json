@@ -1,14 +1,24 @@
 {
   "name": "steward",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Guardrailed voice-support and dispatch orchestration backend (Node.js, TypeScript, MySQL)",
+  "type": "module",
+  "main": "dist/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "nodejs",
+    "typescript",
+    "mysql",
+    "voice-ai",
+    "guardrails"
+  ],
+  "author": "Lakshraj Singh Rao",
+  "license": "MIT",
   "dependencies": {
     "@google/genai": "^3.9.0",
     "dotenv": "^18.0.10",
